@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ Hi, I'm Nanndish Satgunarajah, a Trainee Software Engineer and Software Engineering graduate with a strong interest in the startup ecosystem, emerging technologies, and building software that solves real-world problems. I'm passionate about exploring how technology can turn ideas into practical solutions and create meaningful impact.</em>
+- 💡 <em>Hi, I'm Nanndish Satgunarajah, a Trainee Software Engineer and Software Engineering graduate with a strong interest in the startup ecosystem, emerging technologies, and building software that solves real-world problems. I'm passionate about exploring how technology can turn ideas into practical solutions and create meaningful impact.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
